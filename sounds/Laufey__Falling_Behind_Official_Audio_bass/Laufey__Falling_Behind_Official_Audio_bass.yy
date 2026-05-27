@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Laufey__Falling_Behind_Official_Audio_bass",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":173.66205,
+  "exportDir":"",
+  "name":"Laufey__Falling_Behind_Official_Audio_bass",
+  "parent":{
+    "name":"New folder",
+    "path":"folders/Sprites/New folder.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Laufey__Falling_Behind_Official_Audio_bass.mp3",
+  "volume":1.0,
+}
